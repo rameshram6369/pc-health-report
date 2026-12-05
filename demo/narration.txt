@@ -1,0 +1,20 @@
+[Scene 1, 0-7s]
+Hi, this is PC Health Report, a small Python tool I built for IT support.
+
+[Scene 2, 7-21s]
+When a user says my PC is slow, a support engineer checks five things: CPU load, memory, disk space, battery, and temperature. Each check gives OK, warn, or fail, and the tool gives one verdict.
+
+[Scene 3, 21-36s]
+First, a real run on this machine. CPU, memory, and disk are all fine. This test machine has no battery or temperature sensor, so those are skipped, not faked. Verdict: healthy.
+
+[Scene 4, 36-53s]
+Now a simulated fault. With the simulate flag, I pretend the disk is ninety five percent full. That check fails, the verdict becomes problem, and the tool tells me the fix. The orange label says this one is simulated.
+
+[Scene 5, 53-66s]
+With the ticket flag, it also prints a short note I can paste into a helpdesk ticket: the machine, the findings, and the next step.
+
+[Scene 6, 66-78s]
+Five small tests check the decision logic. It is a learning project, so the limits are honest: it reads one moment, and temperature depends on the PC.
+
+[Scene 7, 78-84s]
+That is PC Health Report. Thanks for watching.
