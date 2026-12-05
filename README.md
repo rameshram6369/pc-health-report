@@ -55,7 +55,9 @@ Real saved outputs are in [`sample/`](sample). The sample was run on a test mach
 
 ## Demo video
 
-See the demo video in the `demo/` folder (about 84 seconds, with voiceover). The simulated fault run is labelled SIMULATED on screen.
+https://github.com/user-attachments/assets/cd38e614-2061-4ad0-9feb-75852dc8e3b7
+
+*84-second demo with voiceover. The simulated fault run is labelled SIMULATED on screen. The same file is in the `demo/` folder.*
 
 ## Tests
 
