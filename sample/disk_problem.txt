@@ -1,0 +1,23 @@
+PC Health Report  -  modal  -  2026-12-05 16:46
+Linux 7.3.4, 1 CPU cores
+------------------------------------------------------------
+[OK  ] 1. CPU load     0.0%
+[OK  ] 2. RAM used     12.2% of 1.9 GB
+[FAIL] 3. Disk used    95.0%, 12.0 GB free  (SIMULATED)
+[SKIP] 4. Battery      no battery found (desktop PC?)
+[SKIP] 5. Temperature  not available on this PC
+------------------------------------------------------------
+VERDICT: PROBLEM
+  Disk used: Disk is almost full. Run Disk Cleanup, empty the Recycle Bin, uninstall unused programs, move big files.
+NOTE: the disk problem above is SIMULATED, not real.
+
+--- ticket note ---
+Subject: PC health check - PROBLEM
+Machine: modal (Linux 7.3.4)
+Findings:
+- CPU load: OK (0.0%)
+- RAM used: OK (12.2% of 1.9 GB)
+- Disk used: FAIL (95.0%, 12.0 GB free  (SIMULATED))
+- Battery: SKIP (no battery found (desktop PC?))
+- Temperature: SKIP (not available on this PC)
+Next step: Disk is almost full. Run Disk Cleanup, empty the Recycle Bin, uninstall unused programs, move big files.

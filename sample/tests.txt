@@ -1,0 +1,10 @@
+test_battery_charging_is_ok (test_pchealth.Tests) ... ok
+test_every_check_has_advice (test_pchealth.Tests) ... ok
+test_judge_levels (test_pchealth.Tests) ... ok
+test_skip_does_not_cause_problem (test_pchealth.Tests) ... ok
+test_verdict_worst_wins (test_pchealth.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

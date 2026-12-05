@@ -1,0 +1,10 @@
+PC Health Report  -  modal  -  2026-12-05 16:46
+Linux 7.3.4, 1 CPU cores
+------------------------------------------------------------
+[OK  ] 1. CPU load     0.0%
+[OK  ] 2. RAM used     12.2% of 1.9 GB
+[OK  ] 3. Disk used    1.6%, 496.1 GB free
+[SKIP] 4. Battery      no battery found (desktop PC?)
+[SKIP] 5. Temperature  not available on this PC
+------------------------------------------------------------
+VERDICT: HEALTHY
